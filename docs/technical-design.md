@@ -1,6 +1,8 @@
 # FinanceTracker: Technical Design
 
-Status: Draft v0.1 · Scope: Canada and US · Audience: owner and future contributors
+Status: Draft v0.2 · Scope: Canada and US · Audience: owner and future contributors
+
+Companion docs: [System diagrams](diagrams.md) · [Data model with ERD and schema](data-model.md). Sections 4 and 5 below are summaries; the companion docs are the detailed reference.
 
 ## 1. Goals and non-goals
 
